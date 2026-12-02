@@ -1,0 +1,125 @@
+<mxfile host="65bd71144e">
+    <diagram id="wm-q0BEkoiSFT2zKIX-T" name="Page-1">
+        <mxGraphModel dx="1644" dy="1255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-3" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-1" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="120" x="-425" y="-90" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-5" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="-L8JBF9kWaaJLjTC0_D2-4" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-570" y="60"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-7" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-2" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="-L8JBF9kWaaJLjTC0_D2-6" value="">
+                    <mxGeometry relative="1" x="0.0759" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-170" y="60"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="температура ≥ 20°C" vertex="1">
+                    <mxGeometry height="80" width="175" x="-450" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-10" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-4" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-4" parent="1" style="whiteSpace=wrap;html=1;" value="да" vertex="1">
+                    <mxGeometry height="60" width="120" x="-630" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-12" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-6" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-11" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-6" parent="1" style="whiteSpace=wrap;html=1;" value="нет" vertex="1">
+                    <mxGeometry height="60" width="120" x="-215" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-16" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-9" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.459;entryY=-0.034;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="-L8JBF9kWaaJLjTC0_D2-13" value="">
+                    <mxGeometry relative="1" x="-0.2848" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-362.5" y="250"/>
+                            <mxPoint x="-362.5" y="297.3"/>
+                        </Array>
+                        <mxPoint x="-370" y="250.00000000000006" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="лёгкая одежда" vertex="1">
+                    <mxGeometry height="60" width="120" x="-630" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-18" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-11" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-L8JBF9kWaaJLjTC0_D2-13" value="">
+                    <mxGeometry relative="1" x="-0.5402" as="geometry">
+                        <mxPoint x="-305" y="240.00000000000006" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="тёплая одежда" vertex="1">
+                    <mxGeometry height="60" width="120" x="-215" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="120" x="-422.5" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-21" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-19" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-20" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Console.WriteLine(&quot;Выбор одежды по погоде&quot;);&lt;br style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;Console.Write(&quot;Введите текущую температуру (°C): &quot;);" vertex="1">
+                    <mxGeometry height="110" width="330" x="190" y="-40" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-23" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-20" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-22" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-20" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="int temperature = Convert.ToInt32(Console.ReadLine());" vertex="1">
+                    <mxGeometry height="60" width="220" x="252.5" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-25" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-22" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="-L8JBF9kWaaJLjTC0_D2-24" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-29" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-22" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="-L8JBF9kWaaJLjTC0_D2-28" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="if (temperature ≥ 20)" vertex="1">
+                    <mxGeometry height="60" width="185" x="270" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-27" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-24" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-26" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="да" vertex="1">
+                    <mxGeometry height="60" width="120" x="100" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-35" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-26" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;endFill=0;" target="-L8JBF9kWaaJLjTC0_D2-32" value="">
+                    <mxGeometry relative="1" x="-0.1475" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="360" y="470"/>
+                            <mxPoint x="360" y="540"/>
+                            <mxPoint x="362.5" y="540"/>
+                        </Array>
+                        <mxPoint x="180" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-26" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rounded=1;" value="&lt;div class=&quot;n6owBd awi2gc&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;Console.WriteLine(&quot;Наденьте лёгкую одежду&quot;);&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; aria-owns=&quot;action-menu-parent-container&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="261.25" x="29.37" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-31" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-28" style="edgeStyle=none;html=1;" target="-L8JBF9kWaaJLjTC0_D2-30" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="нет" vertex="1">
+                    <mxGeometry height="60" width="120" x="510" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-37" edge="1" parent="1" source="-L8JBF9kWaaJLjTC0_D2-30" style="edgeStyle=orthogonalEdgeStyle;html=1;" value="">
+                    <mxGeometry relative="1" x="-0.0086" as="geometry">
+                        <mxPoint x="360" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-30" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rounded=1;" value="&lt;div class=&quot;n6owBd awi2gc&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;Console.WriteLine(&quot;Наденьте тёплую одежду&quot;);&lt;/div&gt;&lt;div class=&quot;n6owBd awi2gc&quot; aria-owns=&quot;action-menu-parent-container&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="261.25" x="439.37" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="-L8JBF9kWaaJLjTC0_D2-32" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div class=&quot;n6owBd awi2gc&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;Console.WriteLine(&quot;Хорошего дня!&quot;);&lt;/div&gt;&lt;div class=&quot;yhAwj&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; margin: 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;/div&gt;&lt;div class=&quot;yhAwj&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; margin: 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; margin: 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;div class=&quot;DBd2Wb&quot; style=&quot;margin: 4px 0px 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;div style=&quot;margin: 0px; border-bottom: 0px rgb(22, 23, 26);&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="90" width="245.63" x="239.69" y="540" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
