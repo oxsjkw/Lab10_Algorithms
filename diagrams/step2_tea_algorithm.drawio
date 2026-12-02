@@ -1,0 +1,132 @@
+<mxfile host="65bd71144e">
+    <diagram id="nEKk0Q9Tg1UVWutevvZR" name="Page-1">
+        <mxGraphModel dx="458" dy="174" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-5" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-1" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="120" x="70" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-7" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-2" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="взять чайник" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-9" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-6" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-6" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="налить воду" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-11" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-8" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-10" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-8" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="поставить на плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-13" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-10" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="включить плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-15" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-12" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-12" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="дождаться закипания" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-17" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-14" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-16" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="налить в чашку" vertex="1">
+                    <mxGeometry height="60" width="120" x="70" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="120" x="70" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-20" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-18" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-19" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="120" x="365" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-22" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-19" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-21" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-19" parent="1" style="whiteSpace=wrap;html=1;" value="взять чайник" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-24" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-21" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-23" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-21" parent="1" style="whiteSpace=wrap;html=1;" value="налить воду" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-26" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-23" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-25" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-23" parent="1" style="whiteSpace=wrap;html=1;" value="поставить на плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-28" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-25" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-27" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-25" parent="1" style="whiteSpace=wrap;html=1;" value="включить плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-30" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-27" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-27" parent="1" style="whiteSpace=wrap;html=1;" value="дождаться закипания" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-32" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-29" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-29" parent="1" style="whiteSpace=wrap;html=1;" value="взять стакан" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-34" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-31" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-33" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-31" parent="1" style="whiteSpace=wrap;html=1;" value="поставить стакан на стол" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-36" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-33" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-35" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-33" parent="1" style="whiteSpace=wrap;html=1;" value="взять чайный пакетик" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-38" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-35" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-37" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-35" parent="1" style="whiteSpace=wrap;html=1;" value="положить пакетик в стакан" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="910" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-40" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-37" style="edgeStyle=none;html=1;" target="66_IxSqNIgFbuMqL0VxQ-39" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-37" parent="1" style="whiteSpace=wrap;html=1;" value="взять чайник" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-42" edge="1" parent="1" source="66_IxSqNIgFbuMqL0VxQ-39" style="edgeStyle=none;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="425" y="1180" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-39" parent="1" style="whiteSpace=wrap;html=1;" value="налить воду в стакан" vertex="1">
+                    <mxGeometry height="60" width="120" x="365" y="1090" as="geometry"/>
+                </mxCell>
+                <mxCell id="66_IxSqNIgFbuMqL0VxQ-43" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="120" x="365" y="1180" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
