@@ -1,0 +1,137 @@
+<mxfile host="65bd71144e">
+    <diagram id="psie1PV_gxkRpg4U9v14" name="Page-1">
+        <mxGraphModel dx="1643" dy="943" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-9" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-1" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="120" x="270" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-11" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-8" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-10" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-8" parent="1" style="whiteSpace=wrap;html=1;" value="random = new Random();&lt;br style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 0px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;secret = random.Next(1, 101);&lt;br style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 0px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;attempts = 0;&lt;br style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 0px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;guessed = false" vertex="1">
+                    <mxGeometry height="60" width="190" x="235" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-15" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-10" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-33" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-10" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-32" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="guessed == false?" vertex="1">
+                    <mxGeometry height="80" width="130" x="265" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-17" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-14" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-16" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-14" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="input = Console.ReadLine()" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-21" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-16" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-20" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-41" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-16" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-40" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-49" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-16" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="EVUnSTSAtEAHD4acqalK-14">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="180" y="420"/>
+                            <mxPoint x="180" y="330"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="int.TryParse(input,out guess)?" vertex="1">
+                    <mxGeometry height="80" width="180" x="240" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-23" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-20" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-22" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-20" parent="1" style="whiteSpace=wrap;html=1;" value="attempts++" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-25" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-22" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-24" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-43" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-22" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-42" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="guess&amp;lt;secret?" vertex="1">
+                    <mxGeometry height="80" width="120" x="270" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-27" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-24" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-26" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-45" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-24" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-44" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-24" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="guess&amp;gt;secret?" vertex="1">
+                    <mxGeometry height="80" width="130" x="265" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-29" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-26" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-28" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-26" parent="1" style="whiteSpace=wrap;html=1;" value="guess = true" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-47" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-28" style="edgeStyle=orthogonalEdgeStyle;html=1;" value="">
+                    <mxGeometry relative="1" x="-0.8055" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="110" y="940"/>
+                            <mxPoint x="110" y="150"/>
+                        </Array>
+                        <mxPoint x="230" y="150" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-28" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;ol class=&quot;T9WCjf qkgVBf&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;li class=&quot;Z1qcYe&quot; style=&quot;margin: 0px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;span class=&quot;iNqyIf&quot; style=&quot;margin: 0px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;вывод: поздравляю! вы угадали число{secret} за {attempts} попыток&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div class=&quot;n6owBd awi2gc&quot; aria-owns=&quot;action-menu-parent-container&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: 12px 0px 16px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="270" x="195" y="910" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-35" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-32" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-34" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-32" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="playAgain = Console.ReadLine()" vertex="1">
+                    <mxGeometry height="60" width="160" x="750" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-37" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-34" style="edgeStyle=none;html=1;" target="EVUnSTSAtEAHD4acqalK-36" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-48" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-34" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="EVUnSTSAtEAHD4acqalK-8">
+                    <mxGeometry relative="1" x="0.0934" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1090" y="350"/>
+                            <mxPoint x="1090" y="150"/>
+                        </Array>
+                        <mxPoint x="400" y="80.00000000000011" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-34" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="playAgain == &quot;да&quot; || playAgain == &quot;Да&quot;?" vertex="1">
+                    <mxGeometry height="80" width="220" x="720" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="120" x="770" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-40" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="вывод: ошибка: введите целое число." vertex="1">
+                    <mxGeometry height="60" width="120" x="530" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-42" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="вывод: больше" vertex="1">
+                    <mxGeometry height="60" width="120" x="530" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-50" edge="1" parent="1" source="EVUnSTSAtEAHD4acqalK-44" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="EVUnSTSAtEAHD4acqalK-42">
+                    <mxGeometry relative="1" x="-0.0008" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="750" y="740"/>
+                            <mxPoint x="750" y="641.5"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="EVUnSTSAtEAHD4acqalK-44" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="вывод: меньше" vertex="1">
+                    <mxGeometry height="60" width="120" x="530" y="710" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
