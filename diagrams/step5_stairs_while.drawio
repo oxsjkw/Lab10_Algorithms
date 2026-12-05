@@ -1,0 +1,71 @@
+<mxfile host="65bd71144e">
+    <diagram id="PQh4lqjCb5FbjF4alq6w" name="Page-1">
+        <mxGraphModel dx="657" dy="404" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-3" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-1" style="edgeStyle=none;html=1;" target="QBbI-9kGsGI5hCH3tg9C-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="120" x="270" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-5" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-2" style="edgeStyle=none;html=1;" target="QBbI-9kGsGI5hCH3tg9C-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="ввод: целевой этаж (N)" vertex="1">
+                    <mxGeometry height="60" width="150" x="255" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-7" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-4" style="edgeStyle=none;html=1;" target="QBbI-9kGsGI5hCH3tg9C-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-4" parent="1" style="whiteSpace=wrap;html=1;" value="текущий этаж = 1" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-9" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-6" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="QBbI-9kGsGI5hCH3tg9C-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="текущий этаж &amp;lt; N?" vertex="1">
+                    <mxGeometry height="80" width="120" x="270" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-12" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-8" style="edgeStyle=none;html=1;" target="QBbI-9kGsGI5hCH3tg9C-11" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-8" parent="1" style="whiteSpace=wrap;html=1;" value="поднять на этаж выше" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="да" vertex="1">
+                    <mxGeometry height="30" width="60" x="380" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-14" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-11" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="QBbI-9kGsGI5hCH3tg9C-13" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-11" parent="1" style="whiteSpace=wrap;html=1;" value="текущий этаж = текущий этаж + 1" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-16" edge="1" parent="1" source="QBbI-9kGsGI5hCH3tg9C-13" style="edgeStyle=none;html=1;" target="QBbI-9kGsGI5hCH3tg9C-15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="вы на целевом этаже!" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="120" x="400" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-17" edge="1" parent="1" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QBbI-9kGsGI5hCH3tg9C-6" value="">
+                    <mxGeometry relative="1" width="100" x="0.0238" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="240" y="560"/>
+                            <mxPoint x="240" y="330"/>
+                        </Array>
+                        <mxPoint x="460" y="560" as="sourcePoint"/>
+                        <mxPoint x="320" y="490" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QBbI-9kGsGI5hCH3tg9C-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="нет" vertex="1">
+                    <mxGeometry height="30" width="60" x="405" y="560" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
